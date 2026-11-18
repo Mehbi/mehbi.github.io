@@ -78,14 +78,14 @@ footer{padding:28px 0;color:var(--muted);font-size:15px}
 .card-actions a{font-weight:700;color:var(--green)}
 
 .back{display:inline-block;margin-top:36px;font-weight:700;color:var(--green)}
-.detalle{display:grid;grid-template-columns:1fr 300px;gap:40px;padding:24px 0 72px;align-items:start}
-.detalle article{min-width:0}
-.detalle article h2{font-size:28px;font-weight:800;margin:40px 0 12px}
-.detalle article h2:first-child{margin-top:0}
-.detalle article p,.detalle .lista{max-width:42em;margin:0}
-.detalle .lista{padding-left:22px}
-.detalle .lista li{margin-bottom:6px}
-.detalle .code{box-shadow:8px 8px 0 var(--lime);margin-top:20px}
+:is(.detalle,.details){display:grid;grid-template-columns:1fr 300px;gap:40px;padding:24px 0 72px;align-items:start}
+:is(.detalle,.details) article{min-width:0}
+:is(.detalle,.details) article h2{font-size:28px;font-weight:800;margin:40px 0 12px}
+:is(.detalle,.details) article h2:first-child{margin-top:0}
+:is(.detalle,.details) article p,:is(.detalle,.details) .lista{max-width:42em;margin:0}
+:is(.detalle,.details) .lista{padding-left:22px}
+:is(.detalle,.details) .lista li{margin-bottom:6px}
+:is(.detalle,.details) .code{box-shadow:8px 8px 0 var(--lime);margin-top:20px}
 .ficha{background:var(--surface);border:2px solid var(--ink);border-radius:var(--radius);padding:24px;box-shadow:8px 8px 0 var(--bright)}
 .ficha h2{font-size:22px;margin-bottom:4px}
 .ficha dl{margin:0}
@@ -99,7 +99,7 @@ footer{padding:28px 0;color:var(--muted);font-size:15px}
 .captura-vacia{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;border:2px dashed var(--muted);border-radius:var(--radius);color:var(--muted);text-align:center;padding:12px}
 .captura figcaption{font-size:15px;color:var(--muted);margin-top:8px}
 @media(max-width:860px){
- .detalle{grid-template-columns:1fr}
+ :is(.detalle,.details){grid-template-columns:1fr}
  .ficha{order:-1}
 }
 @media(max-width:520px){.capturas{grid-template-columns:1fr}}
@@ -113,8 +113,26 @@ footer{padding:28px 0;color:var(--muted);font-size:15px}
 .card:hover{transform:translateY(-4px);box-shadow:0 8px 0 var(--bright)}
 .card:hover .card-link{color:var(--green);text-decoration:underline}
 .card-actions a{position:relative;z-index:1}
-.foto{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:2px solid var(--ink);border-radius:var(--radius);margin-bottom:28px;background:var(--surface)}
-.detalle article .foto + h2{margin-top:0}
+.foto{position:absolute;top:28px;right:99px;display:block;width:150px;height:150px;margin:0;object-fit:contain;border:2px solid var(--ink);border-radius:var(--radius);background:var(--surface);box-shadow:6px 6px 0 var(--bright)}
+main.wrap{position:relative}
+@media(min-width:861px){
+ main.wrap:has(.foto){display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-content:start;padding-bottom:72px}
+ main.wrap:has(.foto) .back{grid-column:1;grid-row:1;justify-self:start}
+ main.wrap:has(.foto) .page-title{grid-column:1;grid-row:2}
+ main.wrap:has(.foto) :is(.detalle,.details){display:contents}
+ main.wrap:has(.foto) :is(.detalle,.details) article{grid-column:1;grid-row:3;padding-top:24px}
+ main.wrap:has(.foto) .ficha{grid-column:2;grid-row:1/4;align-self:start;margin-top:356px}
+ .foto{right:24px;width:300px;height:300px;box-shadow:8px 8px 0 var(--bright)}
+}
+@media(max-width:860px){
+ .foto{right:24px}
+ main.wrap:has(.foto) .page-title{padding-right:190px;min-height:200px}
+}
+@media(max-width:560px){
+ .foto{width:96px;height:96px;top:20px;box-shadow:4px 4px 0 var(--bright)}
+ main.wrap:has(.foto) .page-title{padding-right:116px;min-height:140px}
+}
+:is(.detalle,.details) article .foto + h2{margin-top:0}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 
 .card{display:flex;flex-direction:column}

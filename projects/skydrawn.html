@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDITA: nombre del proyecto y una frase corta para buscadores -->
+<title>Skydrawn · Diego Aguirre</title>
+<meta name="description" content="Una frase que explique qué es este proyecto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="logo" href="/index.html">mevi<span>.</span>click</a>
+  <nav aria-label="Principal">
+   <a href="/index.html">Inicio</a>
+   <a href="/proyectos.html" aria-current="page">Trabajo</a>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap">
+ <a class="back" href="/proyectos.html">Volver a proyectos</a>
+
+ <div class="page-title">
+  <!-- EDITA: nombre del proyecto y resumen de una o dos frases -->
+  <h1>SkyDrawn Network</h1>
+  <p>Servidor de Minecraft enfocado en experiencias custom.</p>
+ </div>
+
+ <div class="details">
+
+  <article>
+   <!-- EDITA: guarda tu foto en assets/proyectos/ y cambia el src y el alt. Borra la línea si no tienes foto. -->
+   <img class="foto" src="/assets/projects/skydrawn-logo.png" alt="Foto o captura del proyecto" width="1280" height="720">
+   <h2>Qué es</h2>
+   <p>
+     Skydrawn Network es un proyecto enfocado en brindar una experiencia survival custom, con mecánicas únicas y un enfoque en la comunidad. 
+     El servidor busca ofrecer a los jugadores un entorno donde puedan explorar, construir y colaborar de manera innovadora, superando las limitaciones del juego base.
+   </p>
+
+   <h2>Cómo está hecho</h2>
+   <p>
+     El servidor está construido con Java y utiliza el framework Spigot para proporcionar una experiencia de juego personalizada. Se implementan mecánicas únicas y se integran plugins para enriquecer la jugabilidad.
+     Para la gestión de datos y la persistencia de información, se emplea una base de datos NoSQL (MongoDB), lo que permite un manejo eficiente de los datos de los jugadores y sus progresos. 
+     Para la comunicación entre servidores, se utiliza Velocity como proxy, y Redis (como base de datos de cache), para mantener una comunicación eficiente y asegurando una experiencia fluida y sin interrupciones para los jugadores.
+   </p>
+
+   <h2>Qué aprendí</h2>
+   <p>
+     Hubo un desafio en cuanto al rendimiento en el servidor, ya que al ser un servidor survival con mecánicas custom, se requería optimizar el código y los plugins para garantizar una experiencia de juego fluida.
+     Aprendí a identificar cuellos de botella en el rendimiento y a implementar soluciones efectivas. Para solucionar el problema de rendimientos y aplicar una separación de responsabilidades, se separó todo en varios servidores; un spawn, un servidor de recursos, un servidor de construcción, un servidor de minas, etc. Esto permitió distribuir la carga de trabajo y mejorar la experiencia de juego para los jugadores.
+   </p>
+
+   <!-- OPCIONAL: capturas. Borra el bloque si no tienes imágenes todavía.
+        Para usar una imagen real, guarda el archivo en assets/proyectos/ y reemplaza el
+        <div class="captura-vacia"> por:
+        <img src="assets/proyectos/nombre-captura.png" alt="Describe lo que se ve en la imagen"> -->
+   <h2>Capturas</h2>
+   <div class="capturas">
+    <figure class="captura">
+     <img src="/assets/projects/screenshots/skydrawn_1.png" alt="Describe lo que se ve en la imagen">
+     <figcaption>Punto de intercambio de materiales de mina.</figcaption>
+    </figure>
+    <figure class="captura">
+     <img src="/assets/projects/screenshots/skydrawn_2.png" alt="Describe lo que se ve en la imagen">
+     <figcaption>Punto de teletransporte aleatorio.</figcaption>
+    </figure>
+    <figure class="captura">
+     <img src="/assets/projects/screenshots/skydrawn_3.png" alt="Describe lo que se ve en la imagen">
+     <figcaption>Mercado.</figcaption>
+    </figure>
+    <figure class="captura">
+     <img src="/assets/projects/screenshots/skydrawn_4.png" alt="Describe lo que se ve en la imagen">
+     <figcaption>Dungeon.</figcaption>
+    </figure>
+   </div>
+  </article>
+
+  <aside class="ficha" aria-label="Ficha del proyecto">
+   <h2>Ficha</h2>
+   <dl>
+    <dt>Estado</dt>
+    <dd>Proyecto pausado</dd>
+    <dt>Mi rol</dt>
+    <dd>Desarrollo de comportamiento logico y estructural</dd>
+    <dt>Año</dt>
+    <dd>2025</dd>
+    <dt>Tecnologías</dt>
+    <dd>
+     <ul class="tags">
+      <li>Java</li>
+      <li>Docker</li>
+      <li>Spigot</li>
+      <li>Velocity</li>
+      <li>MongoDB</li>
+      <li>Redis</li>
+     </ul>
+    </dd>
+   </dl>
+  </aside>
+
+ </div>
+</main>
+
+<footer><div class="wrap">© Diego Aguirre</div></footer>
+</body>
+</html>
