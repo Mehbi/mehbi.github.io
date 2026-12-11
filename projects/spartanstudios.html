@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDITA: nombre del proyecto y una frase corta para buscadores -->
+<title>Spartan · Diego Aguirre</title>
+<meta name="description" content="Una frase que explique qué es este proyecto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="logo" href="/index.html">mevi<span>.</span>click</a>
+  <nav aria-label="Principal">
+   <a href="/index.html">Inicio</a>
+   <a href="/proyectos.html" aria-current="page">Trabajo</a>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap">
+ <a class="back" href="/proyectos.html">Volver a proyectos</a>
+
+ <div class="page-title">
+  <!-- EDITA: nombre del proyecto y resumen de una o dos frases -->
+  <h1>Spartan Studios</h1>
+  <p>Estudio de desarrollo y bot de Discord.</p>
+ </div>
+
+ <div class="details">
+
+  <article>
+   <!-- EDITA: guarda tu foto en assets/proyectos/ y cambia el src y el alt. Borra la línea si no tienes foto. -->
+   <img class="foto" src="/assets/projects/spartan-logo.png" alt="Foto o captura del proyecto" width="1280" height="720">
+   <h2>Qué es</h2>
+   <p>
+       Spartan Studios es un emprendimiento centrado en brindar oportunidades a freelancers a traves de trabajos.
+   </p>
+
+   <h2>Cómo está hecho</h2>
+   <p>
+       El emprendimiento consiste en un bot de Discord y un servidor en este para brindar comunicación y facilidades a los usuarios. Está construido sobre DiscordJDA, MongoDB y Redis y un webhook de PayPal para manejar pagos.
+   </p>
+
+   <h2>Qué aprendí</h2>
+   <p>
+       Aprendí a arquitecturizar correctamente mis proyectos y no aplicar sobreingenieria, haciendo los plazos de entrega más cortos. También el uso y manejo de solicitudes http.
+   </p>
+
+   <!-- OPCIONAL: capturas. Borra el bloque si no tienes imágenes todavía.
+        Para usar una imagen real, guarda el archivo en assets/proyectos/ y reemplaza el
+        <div class="captura-vacia"> por:
+        <img src="assets/proyectos/nombre-captura.png" alt="Describe lo que se ve en la imagen"> -->
+
+        <h2>Capturas</h2>
+        <div class="capturas">
+         <figure class="captura">
+          <img src="/assets/projects/screenshots/spartan_welcome.png" alt="Simulación de mensaje de bienvenida">
+          <figcaption>Simulación de mensaje de bienvenida.</figcaption>
+         </figure>
+         <figure class="captura">
+          <img src="/assets/projects/screenshots/spartan_invoice_generated.png" alt="Generación de factura">
+          <figcaption>Emisión de factura.</figcaption>
+         </figure>
+         <figure class="captura">
+          <img src="/assets/projects/screenshots/spartan_invoice_paid.png" alt="Describe lo que se ve en la imagen">
+          <figcaption>Factura pagada.</figcaption>
+         </figure>
+        </div>
+       </article>
+  <aside class="ficha" aria-label="Ficha del proyecto">
+   <h2>Ficha</h2>
+   <dl>
+    <dt>Estado</dt>
+    <dd>Proyecto pausado</dd>
+    <dt>Mi rol</dt>
+    <dd>Desarrollo completo</dd>
+    <dt>Año</dt>
+    <dd>2026</dd>
+    <dt>Tecnologías</dt>
+    <dd>
+     <ul class="tags">
+      <li>Java</li>
+      <li>DiscordJDA</li>
+      <li>Docker</li>
+      <li>MongoDB</li>
+      <li>Redis</li>
+     </ul>
+    </dd>
+   </dl>
+  </aside>
+
+ </div>
+</main>
+
+<footer><div class="wrap">© Diego Aguirre</div></footer>
+</body>
+</html>
