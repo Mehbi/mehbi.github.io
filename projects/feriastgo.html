@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feria de libros 2026 · Diego Aguirre</title>
+<meta name="description" content="Una frase que explique qué es este proyecto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="logo" href="/index.html">mevi<span>.</span>click</a>
+  <nav aria-label="Principal">
+   <a href="/index.html">Inicio</a>
+   <a href="/proyectos.html" aria-current="page">Trabajo</a>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap">
+ <a class="back" href="/proyectos.html">Volver a proyectos</a>
+
+ <div class="page-title">
+  <!-- EDITA: nombre del proyecto y resumen de una o dos frases -->
+  <h1>Feria del libro 2026</h1>
+  <p>Evento de Minecraft enfocado en la busqueda de libros.</p>
+ </div>
+
+ <div class="details">
+
+  <article>
+   <!-- EDITA: guarda tu foto en assets/proyectos/ y cambia el src y el alt. Borra la línea si no tienes foto. -->
+   <img class="foto" src="/assets/projects/skydrawn-logo.png" alt="Foto o captura del proyecto" width="1280" height="720">
+   <h2>Qué es</h2>
+   <p>
+       Evento sociocultural en Santiago del Estero donde se exhibio un evento de Minecraft enfocado en la busqueda de libros y una competencia de construcción.
+   </p>
+
+   <h2>Cómo está hecho</h2>
+   <p>
+     El servidor está construido con Java y utiliza el framework Spigot para proporcionar una experiencia de juego personalizada. Se implementan mecánicas únicas y se integran plugins para enriquecer la jugabilidad.
+     Para la gestión de datos y la persistencia de información, se emplea una base de datos NoSQL (MongoDB), lo que permite un manejo eficiente de los datos de los jugadores y sus progresos.
+     Para la comunicación entre servidores, se utiliza Velocity como proxy, y Redis (como base de datos de cache), para mantener una comunicación eficiente y asegurando una experiencia fluida y sin interrupciones para los jugadores.
+   </p>
+
+   <h2>Qué aprendí</h2>
+   <p>
+       Aprendí el uso de la API de AdvancedSlimePaper para el manejo de mundos en memoria, permitiendo la regeneración de plantillas de manera rápida y eficiente para los minijuegos.
+   </p>
+
+  <aside class="ficha" aria-label="Ficha del proyecto">
+   <h2>Ficha</h2>
+   <dl>
+    <dt>Estado</dt>
+    <dd>Proyecto finalizado</dd>
+    <dt>Mi rol</dt>
+    <dd>Desarrollo completo</dd>
+    <dt>Año</dt>
+    <dd>2026</dd>
+    <dt>Tecnologías</dt>
+    <dd>
+     <ul class="tags">
+      <li>Java</li>
+      <li>Docker</li>
+      <li>Spigot</li>
+      <li>Velocity</li>
+      <li>MongoDB</li>
+     </ul>
+    </dd>
+   </dl>
+  </aside>
+
+ </div>
+</main>
+
+<footer><div class="wrap">© Diego Aguirre</div></footer>
+</body>
+</html>
